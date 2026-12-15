@@ -1,0 +1,7 @@
+# Copia este archivo como terraform.tfvars y reemplaza los dos valores.
+# Es preferible usar scripts/preparar.ps1 para generarlo con comprobaciones.
+subscription_id      = "REEMPLAZAR_POR_EL_UUID_DE_AZURE_FOR_STUDENTS"
+ubuntu_image_version = "REEMPLAZAR_POR_VERSION_NUMERICA_CONSULTADA_EN_AZURE"
+ssh_public_key_path  = "./keys/techustart.pub"
+# azure_region = "eastus"
+# tamano_vm    = "Standard_B1s"

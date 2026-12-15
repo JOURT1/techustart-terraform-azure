@@ -1,0 +1,6 @@
+[
+  {
+    "code": "ProvisioningState/succeeded",
+    "message": "Enable succeeded: \n[stdout]\nstatus: done\nactive\nServer version: Apache/2.4.52 (Ubuntu)\nServer built:   2026-12-10T14:44:17\napache2\t2.4.52-1ubuntu4.29\n\n[stderr]\n"
+  }
+]

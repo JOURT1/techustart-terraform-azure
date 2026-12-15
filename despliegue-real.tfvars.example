@@ -1,0 +1,9 @@
+# Perfil utilizado en la suscripcion estudiantil de esta practica.
+# eastus y Standard_B1s se conservan como defaults en variables.tf,
+# pero Azure restringe esa region/tamano en la suscripcion activada.
+# Esta alternativa x64 de 1 GB esta incluida en las horas gratuitas publicadas.
+azure_region         = "northcentralus"
+tamano_vm            = "Standard_B2ats_v2"
+ubuntu_image_version = "22.04.202612120"
+subscription_id      = "REEMPLAZAR_POR_TU_SUBSCRIPCION_ESTUDIANTIL"
+ssh_public_key_path  = "./keys/techustart.pub"

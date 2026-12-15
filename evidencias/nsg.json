@@ -1,0 +1,18 @@
+[
+  {
+    "acceso": "Deny",
+    "direccion": "Inbound",
+    "nombre": "Denegar-Otras-Entradas",
+    "origen": "*",
+    "prioridad": 200,
+    "puerto": "*"
+  },
+  {
+    "acceso": "Allow",
+    "direccion": "Inbound",
+    "nombre": "Permitir-HTTP",
+    "origen": "Internet",
+    "prioridad": 100,
+    "puerto": "80"
+  }
+]
